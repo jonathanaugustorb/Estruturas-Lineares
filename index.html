@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Preço por Quantidade - ML Prática</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tensorflow/tfjs@latest"></script>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+        <h2>Previsão de Preço por Quantidade (IA Treino)</h2>
+        <p>Digite a quantidade de itens para prever o preço total:</p>
+        
+        <input type="number" id="quantidade" placeholder="Ex: 5" min="0">
+        <button onclick="treinarEPrever()">Treinar e Prever</button>
+        
+        <h3 id="status">Status: Aguardando...</h3>
+        <h2 id="resultado"></h2>
+    </div>
+
+<script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,35 @@
+Alterações realizadas no projeto Tensor.js para mudança de tema:
+
+1. index.html:
+   - Título da página alterado de "Aula de ML Prática" para "Preço por Quantidade - ML Prática"
+   - Título principal alterado de "Previsão de Notas (IA de verdade)" para "Previsão de Preço por Quantidade (IA de verdade)"
+   - Texto descritivo alterado de "Digite as horas de estudo para prever a nota:" para "Digite a quantidade de itens para prever o preço total:"
+   - ID do input alterado de "horas" para "quantidade"
+   - Placeholder alterado de "Ex: 5" para "Ex: 5" (manteve, mas contexto mudou)
+   - Adicionado atributo min="0" ao input para evitar valores negativos
+   - Adicionado link para arquivo CSS: <link rel="stylesheet" href="style.css">
+   - Envolvido o conteúdo principal em uma div com classe "container" para melhor estilização
+
+2. style.css (novo arquivo criado):
+   - Criado arquivo de estilos CSS para melhorar a aparência da página
+   - Fundo cinza claro (#f4f4f4) com centralização vertical e horizontal
+   - Container branco com bordas arredondadas, sombra e largura máxima de 400px
+   - Estilos para títulos, parágrafos, input, botão e elementos de status/resultado
+   - Botão verde com efeito hover
+   - Cores diferenciadas para status (laranja) e resultado (azul)
+
+3. script.js:
+   - Variável "horasDigitadas" renomeada para "quantidadeDigitada"
+   - ID do elemento no DOM alterado de "horas" para "quantidade"
+   - Comentários ajustados: "X = horas de estudo / Y = notas" para "X = quantidade de itens / Y = preço total"
+   - Variável "dadosEntrada" renomeada para "dadosQuantidade"
+   - Variável "dadosSaida" renomeada para "dadosPreco"
+   - Dados de treinamento alterados: quantidade [1,2,3,4] -> preço [10,20,30,40] (relação linear preço = 10 * quantidade)
+   - Texto do resultado alterado de "Nota Prevista: " para "Preço Previsto: R$ "
+   - Adicionado símbolo de moeda "R$ " no resultado
+
+4. Geral:
+   - Tema alterado de "Previsão de Notas" para "Preço por Quantidade"
+   - Mantida a estrutura simples e direta, focando em boas práticas de código
+   - Adicionada estilização CSS para melhor experiência do usuário
+   - Código permanece assíncrono e usa TensorFlow.js para demonstração de ML
